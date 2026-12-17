@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Bin.Abstractions/Bin.Abstractions.csproj" />
+    <Project Path="src/Bin.Generator/Bin.Generator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Bin.Tests/Bin.Tests.csproj" />
+  </Folder>
+</Solution>
