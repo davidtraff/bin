@@ -4,8 +4,8 @@
     <Version>0.1.0</Version>
     <Authors>David Träff</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/your-org/bin</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/your-org/bin</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/davidtraff/bin</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/davidtraff/bin</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>
